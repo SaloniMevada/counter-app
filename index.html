@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter App</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Counter App</h1>
+            <p>Track every count with a modern, responsive, and interactive experience.</p>
+        </header>
+
+        <section class="counter-card">
+
+            <h2>Current Count</h2>
+
+            <div id="count" class="count">
+                0
+            </div>
+
+            <div class="step-section">
+
+                <label for="stepInput">
+                    Step Value
+                </label>
+
+                <input
+                    type="number"
+                    id="stepInput"
+                    placeholder="Enter Step"
+                    value="1"
+                    min="1"
+                >
+
+            </div>
+
+            <div class="button-group">
+
+                <button id="incrementBtn">
+                    +
+                </button>
+
+                <button id="decrementBtn">
+                    -
+                </button>
+
+                <button id="resetBtn">
+                    Reset
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section class="stats">
+
+            <h2>Statistics</h2>
+
+            <div class="stats-grid">
+
+                <div class="card">
+                    <h3>Highest</h3>
+                    <span id="highest">
+                        0
+                    </span>
+                </div>
+
+                <div class="card">
+                    <h3>Lowest</h3>
+                    <span id="lowest">
+                        0
+                    </span>
+                </div>
+
+                <div class="card">
+                    <h3>Total +</h3>
+                    <span id="totalIncrement">
+                        0
+                    </span>
+                </div>
+
+                <div class="card">
+                    <h3>Total -</h3>
+                    <span id="totalDecrement">
+                        0
+                    </span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="history">
+
+            <div class="history-header">
+                <h2>History</h2>
+                <button id="clearHistory">
+                    Clear
+                </button>
+            </div>
+
+            <ul id="historyList"></ul>
+            </ul>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
